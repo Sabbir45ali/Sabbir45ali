@@ -31,7 +31,7 @@
 
 
   I'm Sabbir ali, from Kolkata<br><br>
-  - 🔭 I’m currently working on [Gynere](https://www.gynere.com/).<br>
+  - 🔭 I was ex-intern on [Gynere](https://www.gynere.com/).<br>
   - 📚 I'm studying on 3rd year in JIS COLLEGE OF ENGINEERIG and persuing my B.Tech in Electronics And Communication Engineering.<br>
   - ⚡ In my free time, I play video games and read books and collect pokemon cards.
 
